@@ -2,11 +2,12 @@
 
 # 👋 Hey, I'm Shoaib Akhtar
 
-### 💻 Full Stack MERN Developer | Software Builder | Lifelong Learner
+### 🚀 Full Stack Developer | MERN Stack | AI & Automation Enthusiast
 
 <p>
   <a href="https://github.com/shoaibrajj"><img src="https://img.shields.io/badge/GitHub-shoaibrajj-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-7C3AED?style=for-the-badge" alt="Focus"/>
+  <a href="https://www.linkedin.com/in/shoaib-akhtar-93518a2a4/"><img src="https://img.shields.io/badge/LinkedIn-Shoaib%20Akhtar-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+  <img src="https://img.shields.io/badge/Focus-Building%20Real%20World%20Products-7C3AED?style=for-the-badge" alt="Focus"/>
   <img src="https://img.shields.io/badge/Location-Multan%2C%20Pakistan-0EA5E9?style=for-the-badge" alt="Location"/>
 </p>
 
@@ -17,21 +18,22 @@
 
 ---
 
-## 🚀 About Me
+## 💫 About Me
 
-I'm **Shoaib Akhtar**, a developer focused on building modern, responsive, and practical software.
+Hi! I'm **Shoaib Akhtar**, a passionate full-stack developer who enjoys transforming ideas into clean, useful, and user-friendly digital products.
 
-- 🌐 Full Stack development with the **MERN stack**
-- ⚛️ Building user interfaces with React
-- 🛠️ Developing APIs and backend services with Node.js and Express
-- 🗄️ Working with MongoDB and MySQL databases
-- 🧠 Exploring AI-powered desktop tools and automation
-- 🎯 Long-term goal: build and grow my own software house
-- 📍 Multan, Pakistan
+- 💻 Focused on **Full Stack Web Development** with the MERN stack
+- ⚛️ Building responsive interfaces with React, JavaScript, and modern UI practices
+- ⚙️ Developing backend services and REST APIs with Node.js and Express
+- 🗄️ Working with MongoDB, MySQL, PHP, and Laravel
+- 🤖 Exploring local AI, desktop applications, and workflow automation with Python
+- 📱 Learning and building cross-platform applications with Flutter
+- 🎯 Long-term mission: build and grow my own software house
+- 📍 Based in Multan, Pakistan
 
-I enjoy turning ideas into useful products, learning new technologies, and improving with every project.
+**My approach:** keep learning, write maintainable code, solve real problems, and turn promising ideas into working software.
 
-## 🧑‍💻 Tech Stack & Tools
+## 🧰 Tech Stack & Tools
 
 <div align="center">
 
@@ -39,22 +41,28 @@ I enjoy turning ideas into useful products, learning new technologies, and impro
 
 </div>
 
-## 🌟 Featured Projects
+## 🚀 Featured Projects
 
-| Project | Description | Technologies | Status |
+| Project | What it does | Technologies | Status |
 |---|---|---|---|
-| 🚑 **CareConnect** | Local platform concept for private ambulance booking and scheduled home nursing services. | Flutter, Laravel, MySQL | 🎯 FYP / In progress |
-| 🤖 **Zyphora AI** | Windows personal assistant concept with chat, voice, and desktop productivity features. | Python, Ollama, Desktop UI | 🛠️ In development |
-| 🛍️ **EWS Store** | E-commerce storefront project for showcasing and selling products online. | Shopify, E-commerce | 🛠️ Store project |
-| 🌐 **MERN Portfolio** | Personal portfolio to present development skills and selected work. | MongoDB, Express, React, Node.js | 📌 Planned |
-| ✅ **Task Manager** | Task tracking app concept with user accounts and CRUD operations. | React, Node.js, MongoDB | 📌 Practice project |
-| 🔗 **URL Shortener** | Short-link service concept with redirect handling and link analytics. | React, Express, MongoDB | 📌 Practice project |
-| 🌦️ **Weather Dashboard** | Responsive weather dashboard concept using a weather API. | JavaScript, API, CSS | 📌 Practice project |
-| 📝 **Notes App** | Notes app concept with create, edit, search, and delete functionality. | React, Node.js | 📌 Practice project |
+| 🚑 **CareConnect** | FYP platform concept for private ambulance booking and scheduled home nursing services. | Flutter, Laravel, MySQL | 🛠️ In progress |
+| 🤖 **Zyphora AI** | Windows personal assistant with chat, voice, local AI, and desktop productivity features. | Python, Ollama, Desktop UI | 🛠️ In development |
+| 🛍️ **EWS Store** | E-commerce storefront project for presenting and selling products online. | Shopify, E-commerce | 🛠️ Store project |
+| 🌐 **MERN Portfolio** | Personal portfolio to showcase skills, experience, and selected work. | React, Node.js, MongoDB | 💡 Planned |
+| ✅ **Task Manager** | Task management app with CRUD operations, categories, and user accounts. | React, Node.js, MongoDB | 💡 Practice build |
+| 🔗 **URL Shortener** | Create short links with redirect handling and basic click analytics. | React, Express, MongoDB | 💡 Practice build |
+| 🌦️ **Weather Dashboard** | Responsive weather interface that displays live conditions from a weather API. | JavaScript, REST API, CSS | 💡 Practice build |
+| 📝 **Notes App** | Create, edit, search, and organize personal notes. | React, Node.js | 💡 Practice build |
+| 💸 **Expense Tracker** | Track income, expenses, categories, and monthly spending summaries. | React, Node.js, MongoDB | 💡 Planned |
+| 🛒 **E-commerce Admin Dashboard** | Admin interface concept for products, orders, and inventory management. | React, Express, MongoDB | 💡 Planned |
+| 💬 **Real-time Chat App** | Messaging app concept with live conversations and user presence. | React, Node.js, Socket.IO | 💡 Planned |
+| 📰 **Blog CMS** | Content management system for writing, editing, and publishing articles. | React, Laravel, MySQL | 💡 Planned |
+| 📦 **Inventory Management** | Manage stock, suppliers, and product movement for a small business. | Laravel, MySQL | 💡 Planned |
+| 🎓 **Student Portal** | Student dashboard concept for profiles, attendance, and academic records. | Flutter, Laravel, MySQL | 💡 Planned |
 
-> Project status is stated honestly. Planned and practice ideas are not represented as completed repositories. I'll add repository links here as each project is published.
+> **Transparency note:** Project labels show their current stage. “Planned” and “Practice build” entries are ideas or learning builds, not claims of completed or published repositories. Repository links will be added when projects are available publicly.
 
-## 📈 GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -68,14 +76,14 @@ I enjoy turning ideas into useful products, learning new technologies, and impro
 
 ## 🤝 Let's Connect
 
-- 🐙 GitHub: [@shoaibrajj](https://github.com/shoaibrajj)
-- 💼 LinkedIn: [Add your LinkedIn profile](https://www.linkedin.com/)
-- 📧 Email: Add your professional email address
+- 🐙 **GitHub:** [@shoaibrajj](https://github.com/shoaibrajj)
+- 💼 **LinkedIn:** [Shoaib Akhtar](https://www.linkedin.com/in/shoaib-akhtar-93518a2a4/)
+- 📍 **Location:** Multan, Pakistan
 
 <div align="center">
 
-### 💡 “Turning ideas into code, and code into useful products.”
+### ✨ “Build with purpose. Learn without limits. Turn ideas into impact.”
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for stopping by — let's build something meaningful!
 
 </div>
